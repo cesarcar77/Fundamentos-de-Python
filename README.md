@@ -17,3 +17,18 @@ En esta sección se implementó:
 - **Uso de variables:** Asignación de valores numéricos y flotantes.
 - **Convertidor:** Aplicación de operadores aritméticos para transformar unidades de medida (Millas a Km).
 - **Expresiones complejas:** Traducción de fórmulas matemáticas a sintaxis de Python respetando la precedencia de operadores.
+
+# Proyecto: Fundamentos de Python
+
+Este repositorio contiene los laboratorios de las Secciones 1 a 4 de la guía de aprendizaje.
+
+## Estructura del Proyecto
+- `seccion1/`: Uso de la función `print()` y argumentos.
+- `seccion2/`: Trabajo con literales y tipos de datos.
+- `seccion3/`: Operadores aritméticos y precedencia.
+- `seccion4/`: Variables y convertidores.
+- `src/`: Programa integrador `puntaje_final_jugador.py`.
+
+## Cómo ejecutar los programas
+Para ejecutar cualquier laboratorio, asegúrate de tener Python instalado y corre el comando:
+`python nombre_del_archivo.py`
